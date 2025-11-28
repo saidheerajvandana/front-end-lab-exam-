@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Feedback Form</title>
+</head>
+<body>
+    <h2>Student Feedback Form</h2>
+
+    <form>
+        <label>Name:</label><br>
+        <input type="text" required><br><br>
+
+        <label>Roll No:</label><br>
+        <input type="text"><br><br>
+
+        <label>Course:</label><br>
+        <input type="text"><br><br>
+
+        <label>Instructor Rating:</label><br>
+        <input type="radio" name="rate"> Excellent
+        <input type="radio" name="rate"> Good
+        <input type="radio" name="rate"> Average
+        <input type="radio" name="rate"> Poor<br><br>
+
+        <label>Comments:</label><br>
+        <textarea rows="4"></textarea><br><br>
+
+        <button type="submit">Submit</button>
+    </form>
+
+</body>
+</html>
